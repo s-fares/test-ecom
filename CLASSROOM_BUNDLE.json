@@ -1,0 +1,7 @@
+{
+  "description": "Prebuilt React shop + portable Playwright packages. Requires installed Node and a supported browser.",
+  "testPackages": "@playwright/test 1.65.2, playwright 1.65.2, playwright-core 1.65.2",
+  "browserBinariesIncluded": false,
+  "platforms": "Windows/macOS with Edge, Chrome or prepared Chromium",
+  "buildToolchainIncluded": false
+}
