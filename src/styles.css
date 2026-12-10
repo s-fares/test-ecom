@@ -5,3 +5,21 @@
 
 /* Keep actionable labels readable on classroom laptop and phone screens. */
 .add-button,.category-nav button,.sort,.sort select{font-size:.875rem}
+
+/* Release 2: catalogue controls, promotion codes and delivery review. */
+.stock-filter{display:inline-flex;align-items:center;gap:9px;margin:0 0 20px;font-size:.9rem;color:#4e5967;cursor:pointer}
+.stock-filter input{width:18px;height:18px;accent-color:#c86916}
+.summary .delivery-policy{font-size:.78rem;color:#647182;padding:11px;background:#f4f6f8;border-radius:4px;line-height:1.5}
+.promo-form{margin:18px 0;padding-top:16px;border-top:1px solid var(--line)}
+.promo-form label{display:block;font-size:.875rem;font-weight:600;margin-bottom:7px}
+.promo-form>div{display:flex;gap:7px}
+.promo-form input{width:100%;min-width:0;border:1px solid #c9cfd6;border-radius:4px;padding:9px;font-size:.875rem}
+.promo-form button{white-space:nowrap;font-size:.875rem;padding:9px}
+.summary .promotion-status{align-items:center;gap:8px;font-size:.78rem;color:#28613c}
+.promotion-status .text-button{font-size:.78rem;white-space:nowrap}
+.review-details{margin:22px 0}
+.review-details>div{padding:11px 0;border-bottom:1px solid var(--line)}
+.review-details dt{font-size:.8rem;color:#6d7784;margin-bottom:4px}
+.review-details dd{margin:0;font-size:1rem;overflow-wrap:anywhere}
+.review-items-heading{margin-top:24px}
+@media(max-width:700px){.summary .delivery-policy{font-size:.8rem}.stock-filter{font-size:.875rem}.promo-form input{font-size:1rem}.review-details dd{font-size:.95rem}}

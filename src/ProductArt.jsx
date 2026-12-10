@@ -14,6 +14,8 @@ export default function ProductArt({ product, large = false }) {
       {product.kind === 'mug' && <><path d="M162 68h12q40 0 31 35-8 24-43 15" strokeWidth="11" /><path d="M64 60h102v68q0 29-51 29t-51-29z" fill="#72a494" /><ellipse cx="115" cy="60" rx="51" ry="13" fill="#c4ddd4" /><path d="M98 35q-12-14 1-27M124 35q-12-14 1-27" stroke="#95b6aa" strokeWidth="5" /></>}
       {product.kind === 'mouse' && <><path d="M74 103q0-63 46-63t46 63v18q0 39-46 39t-46-39z" fill="#a1afc1" /><path d="M120 44v50M78 93h85" strokeWidth="4" /><rect x="114" y="58" width="12" height="24" rx="6" fill="#31465b" stroke="none" /></>}
       {product.kind === 'speaker' && <><rect x="63" y="41" width="114" height="120" rx="24" fill="#b47d6d" /><circle cx="120" cy="107" r="33" fill="#7a5146" /><circle cx="120" cy="107" r="19" fill="#c79585" /><path d="M99 61h42" strokeWidth="5" /></>}
+      {product.kind === 'bottle' && <><rect x="102" y="22" width="36" height="21" rx="5" fill="#527b79" /><path d="M101 43h38v14q21 12 21 32v57q0 17-40 17t-40-17V89q0-20 21-32z" fill="#82b7b1" /><path d="M89 102h62M109 69v48" stroke="#bfe0db" strokeWidth="5" /></>}
+      {product.kind === 'monitor' && <><rect x="31" y="35" width="178" height="104" rx="8" fill="#32465e" /><rect x="42" y="46" width="156" height="79" rx="2" fill="#b2d9df" stroke="none" /><path d="M120 140v21M88 163h64" strokeWidth="9" /><path d="M46 120l47-43 35 28 35-40 32 55" stroke="#7cb1bd" strokeWidth="4" /></>}
     </g>
   </svg>;
 }

@@ -1,5 +1,16 @@
 # Jumia Local: React + Playwright workshop
 
+## Release 2 workshop
+
+This is release 2. Read [RELEASE_NOTES_V2.md](RELEASE_NOTES_V2.md) for the eight
+new requirements. [WORKSHOP_TEST_CASES.md](WORKSHOP_TEST_CASES.md) remains the
+original six-scenario baseline for students to review and update.
+
+The example tests have been removed from this checkout for the student exercise.
+`npm test` needs students' own `.spec.ts` files in `tests/`. The original starter
+package documentation below describes examples that may no longer be included.
+
+
 A small, independent classroom shop inspired by Jumia. Eight fictional products,
 search, category filters, price sorting, product details, a saved cart and a demo
 checkout. All images, styles, React code and product data are served locally.
